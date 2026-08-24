@@ -1,0 +1,9 @@
+# Arquivos compilados
+*.class
+bin/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
