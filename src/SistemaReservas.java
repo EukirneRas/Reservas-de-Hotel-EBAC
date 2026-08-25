@@ -1,17 +1,5 @@
 import java.util.InputMismatchException;
 import java.util.Scanner;
-
-/**
- * Sistema de Controle de Reservas de Hotel.
- *
- * Programa de console que permite cadastrar, listar, buscar e ordenar
- * reservas de hóspedes, utilizando um vetor de tamanho fixo como
- * estrutura de armazenamento.
- *
- * Conceitos aplicados: orientação a objetos, vetores, laços (for, while,
- * do-while), condições (if/else, switch), encapsulamento e
- * desacoplamento em métodos auxiliares.
- */
 public class SistemaReservas {
 
     // Vetor fixo de reservas (capacidade máxima definida em CAPACIDADE_MAXIMA)

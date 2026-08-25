@@ -1,11 +1,3 @@
-/**
- * Representa uma reserva de hotel feita por um hóspede.
- *
- * A classe é responsável por armazenar os dados da reserva e por
- * garantir, através de validações nos setters/construtores, que
- * nenhuma reserva seja criada com dados inconsistentes
- * (ex.: dias de estadia menores que 1 ou diária negativa/zero).
- */
 public class Reserva {
 
     // ----- Atributos (encapsulados: acesso somente via getters/setters) -----
@@ -15,12 +7,7 @@ public class Reserva {
     private double valorDiaria;
 
     /**
-     * Construtor completo.
-     *
-     * @param nomeHospede  nome do hóspede
-     * @param tipoQuarto   tipo do quarto (ex.: Standard, Luxo, Presidencial)
-     * @param numeroDias   quantidade de dias da estadia (mínimo 1)
-     * @param valorDiaria  valor cobrado por dia (deve ser maior que 0)
+     * Construtor
      */
     public Reserva(String nomeHospede, String tipoQuarto, int numeroDias, double valorDiaria) {
         this.setNomeHospede(nomeHospede);
@@ -30,13 +17,7 @@ public class Reserva {
     }
 
     /**
-     * Construtor reduzido (sobrecarga) — cadastro rápido apenas com nome
-     * e tipo de quarto. Os demais campos recebem valores padrão válidos
-     * (1 dia de estadia e diária de R$ 100,00), podendo ser ajustados
-     * depois via setters.
-     *
-     * @param nomeHospede nome do hóspede
-     * @param tipoQuarto  tipo do quarto
+     * Sobrecarga
      */
     public Reserva(String nomeHospede, String tipoQuarto) {
         this(nomeHospede, tipoQuarto, 1, 100.0);
